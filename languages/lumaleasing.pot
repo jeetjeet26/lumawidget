@@ -1,0 +1,146 @@
+# Copyright (C) 2025 P11 Creative
+# This file is distributed under the GPL-3.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: LumaLeasing AI Assistant 1.0.0\n"
+"Report-Msgid-Bugs-To: support@p11creative.com\n"
+"POT-Creation-Date: 2025-12-15 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: admin/class-admin.php:30
+msgid "LumaLeasing Settings"
+msgstr ""
+
+#: admin/class-admin.php:31
+msgid "LumaLeasing"
+msgstr ""
+
+#: admin/views/admin-page.php:50
+msgid "Configuration"
+msgstr ""
+
+#: admin/views/admin-page.php:60
+msgid "Enable Widget"
+msgstr ""
+
+#: admin/views/admin-page.php:64
+msgid "Turn the widget on or off without removing your API key"
+msgstr ""
+
+#: admin/views/admin-page.php:71
+msgid "API URL"
+msgstr ""
+
+#: admin/views/admin-page.php:81
+msgid "The URL of your P11 Platform instance (no trailing slash)"
+msgstr ""
+
+#: admin/views/admin-page.php:87
+msgid "API Key"
+msgstr ""
+
+#: admin/views/admin-page.php:102
+msgid "Get your API key from your P11 Platform dashboard at Settings → LumaLeasing"
+msgstr ""
+
+#: admin/views/admin-page.php:117
+msgid "Status: Not tested"
+msgstr ""
+
+#: admin/views/admin-page.php:130
+msgid "Test Connection"
+msgstr ""
+
+#: admin/views/admin-page.php:137
+msgid "Widget Position"
+msgstr ""
+
+#: admin/views/admin-page.php:141
+msgid "Bottom Right"
+msgstr ""
+
+#: admin/views/admin-page.php:144
+msgid "Bottom Left"
+msgstr ""
+
+#: admin/views/admin-page.php:148
+msgid "Where the chat button appears on your website"
+msgstr ""
+
+#: admin/views/admin-page.php:153
+msgid "Save Settings"
+msgstr ""
+
+#: admin/views/admin-page.php:162
+msgid "Usage Instructions"
+msgstr ""
+
+#: admin/views/admin-page.php:165
+msgid "Shortcode"
+msgstr ""
+
+#: admin/views/admin-page.php:169
+msgid "Widget Area"
+msgstr ""
+
+#: includes/class-api-validator.php:35
+msgid "Insufficient permissions"
+msgstr ""
+
+#: includes/class-api-validator.php:42
+msgid "API key and URL are required"
+msgstr ""
+
+#: includes/class-api-validator.php:66
+msgid "Connection failed: %s"
+msgstr ""
+
+#: includes/class-api-validator.php:81
+msgid "Connected successfully!"
+msgstr ""
+
+#: includes/class-api-validator.php:93
+msgid "Invalid API key or configuration"
+msgstr ""
+
+#: includes/class-api-validator.php:96
+msgid "Invalid or inactive API key"
+msgstr ""
+
+#: includes/class-api-validator.php:98
+msgid "API endpoint not found. Please check your API URL."
+msgstr ""
+
+#: includes/class-api-validator.php:100
+msgid "Server error. Please try again later."
+msgstr ""
+
+#: includes/class-widget.php:17
+msgid "LumaLeasing AI Chat"
+msgstr ""
+
+#: includes/class-widget.php:19
+msgid "Display AI assistant chat trigger in your sidebar"
+msgstr ""
+
+#: includes/class-widget.php:40
+msgid "Need Help?"
+msgstr ""
+
+#: includes/class-widget.php:45
+msgid "Chat with our AI assistant"
+msgstr ""
+
+#: includes/class-widget.php:49
+msgid "Start Chat"
+msgstr ""
+
+
+
+
